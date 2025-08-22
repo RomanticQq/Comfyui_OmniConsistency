@@ -269,6 +269,9 @@ class Comfyui_OmniConsistency:
         clear_cache(_OmniGeneratorSingleton._pipe.transformer)
         return ([img_tensor],)
 
+
+# ------------------add node-------------------------------------------------
+from .omniconsistency_nodes_v2 import Comfyui_OmniConsistency_v2
 # ---------------- register -------------------------------------------------
-NODE_CLASS_MAPPINGS = {"Comfyui_OmniConsistency": Comfyui_OmniConsistency}
-NODE_DISPLAY_NAME_MAPPINGS = {"Comfyui_OmniConsistency": "OmniConsistency Generator"}
+NODE_CLASS_MAPPINGS = {"Comfyui_OmniConsistency": Comfyui_OmniConsistency, "Comfyui_OmniConsistency_v2": Comfyui_OmniConsistency_v2}
+NODE_DISPLAY_NAME_MAPPINGS = {"Comfyui_OmniConsistency": "OmniConsistency Generator", "Comfyui_OmniConsistency_v2": "OmniConsistency Generator v2"}
