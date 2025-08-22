@@ -6,6 +6,10 @@ https://github.com/showlab/OmniConsistency ComfyUI need 40GB VRAM to run.
 
 ![show](./asset/1-workflow.png)
 
+## News
+
+- **[2025-08-22]** 🚀 add customize the strength of lora node
+
 ## Installation
 Clone the plugin repository into /path/to/ComfyUI/custom_nodes:
 ```
